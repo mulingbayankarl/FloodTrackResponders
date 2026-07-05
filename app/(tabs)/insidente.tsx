@@ -31,7 +31,7 @@ const incidents = [
     time: "12 mins ago",
     priority: "high",
     status: "responding",
-    priorityColor: "#FF6B00",
+    priorityColor: "#160d06",
   },
   {
     title: "Standing Water - Town Center",
